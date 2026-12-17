@@ -1,30 +1,31 @@
 # راهنمای تصویری نصب دستی پلاگین در Obsidian
 
-یک راهنمای فارسی کوتاه برای نصب دستی پلاگین در نسخه دسکتاپ Obsidian، همراه با تصاویر واقعی از GitHub، پوشه پلاگین‌ها و تنظیمات برنامه.
+آموزش فارسی کوتاه و تصویری نصب دستی پلاگین در نسخه دسکتاپ Obsidian.
 
 ## مشاهده آموزش
 
 https://helliprojects.github.io/learning/
 
-## مراحل آموزش
+## مراحل
 
-1. دانلود فایل‌های آماده پلاگین از بخش Releases
-2. باز کردن پوشه `.obsidian/plugins` والت
-3. ساخت پوشه‌ای با نام `id` پلاگین و کپی فایل‌های لازم
+1. دانلود بسته آماده نصب از بخش Releases
+2. استخراج فایل ZIP
+3. کپی پوشه کامل پلاگین در مسیر `.obsidian/plugins/` والت
 4. تازه‌سازی فهرست و فعال‌سازی پلاگین
+
+نام پوشه پلاگین می‌تواند یک نام ساده و دلخواه باشد و لازم نیست دقیقاً با شناسه پلاگین برابر باشد. همه فایل‌ها و پوشه‌های بسته نصب را با حفظ ساختار داخلی منتقل کنید.
 
 ## تصاویر
 
-تصاویر صفحه GitHub و فایل‌منیجر از گفتگوهای انجمن Obsidian و تصویر فایل‌های پلاگین از راهنمای [It's FOSS](https://itsfoss.com/obsidian-use-plugin/) هستند. تصاویر در سایت به نسخه اصلی لینک دارند.
+تصاویر محیط GitHub و Obsidian از انجمن Obsidian هستند. تصویر استخراج ZIP و دیاگرام مسیر نصب به‌صورت اختصاصی برای این آموزش ساخته شده‌اند.
 
 ## منابع رسمی
 
-- [راهنمای رسمی ساخت و فعال‌سازی پلاگین](https://docs.obsidian.md/Plugins/Getting%20started/Build%20a%20plugin)
-- [مرجع manifest.json](https://docs.obsidian.md/Reference/Manifest)
+- [راهنمای توسعه پلاگین Obsidian](https://docs.obsidian.md/Plugins/Getting%20started/Build%20a%20plugin)
 - [راهنمای Community plugins](https://obsidian.md/help/community-plugins)
 
 ## انتشار
 
-سایت با GitHub Actions از پوشه `site/` منتشر می‌شود. برای فعال‌سازی اولیه، در تنظیمات مخزن به Settings → Pages بروید و Source را روی **GitHub Actions** قرار دهید.
+سایت با GitHub Actions از پوشه `site/` منتشر می‌شود.
 
 > این آموزش مستقل و غیررسمی است و وابستگی یا تأیید رسمی از سوی Obsidian ندارد.
