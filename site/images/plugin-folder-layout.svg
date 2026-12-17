@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Example plugin folder placement</title>
+<desc id="desc">The plugin folder is placed inside the plugins folder under the vault's .obsidian folder. The example folder contains multiple files and subfolders.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf8ff"/><stop offset="1" stop-color="#f0ebff"/></linearGradient>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b6be5"/><stop offset="1" stop-color="#6246bd"/></linearGradient>
+  <linearGradient id="folder" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffdc79"/><stop offset="1" stop-color="#f4b83f"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3b2c68" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+<circle cx="1120" cy="50" r="120" fill="#e7ddff" opacity=".42"/>
+<circle cx="80" cy="530" r="130" fill="#e7ddff" opacity=".36"/>
+<text x="600" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#30264f">Example plugin folder placement</text>
+<text x="600" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#716a86">Put the extracted plugin folder inside .obsidian / plugins</text>
+
+<g filter="url(#shadow)">
+ <rect x="55" y="145" width="480" height="330" rx="22" fill="#fff" stroke="#e4def3" stroke-width="2"/>
+ <rect x="665" y="145" width="480" height="330" rx="22" fill="#fff" stroke="#e4def3" stroke-width="2"/>
+</g>
+
+<text x="295" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#554a78">Folder path in your vault</text>
+<text x="905" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#554a78">Inside the plugin folder</text>
+
+<!-- folder tree -->
+<g font-family="Arial,sans-serif" font-size="19" fill="#332d47">
+ <g transform="translate(95 230)">
+  <path d="M0 13h36l12 12h76v60H0z" fill="url(#folder)" stroke="#e6a92e" stroke-width="2"/>
+  <text x="145" y="53">My Vault</text>
+ </g>
+ <path d="M115 315v27" stroke="#c6bbdf" stroke-width="4" stroke-linecap="round"/>
+ <g transform="translate(132 333)">
+  <path d="M0 13h32l10 10h66v54H0z" fill="#e8e1ff" stroke="#9c87dc" stroke-width="2"/>
+  <text x="128" y="48">.obsidian</text>
+ </g>
+ <path d="M152 410v22" stroke="#c6bbdf" stroke-width="4" stroke-linecap="round"/>
+ <g transform="translate(169 420)">
+  <rect x="-10" y="-8" width="315" height="62" rx="14" fill="#f1edff" stroke="#a28ae9" stroke-width="2"/>
+  <path d="M0 7h30l10 10h58v27H0z" fill="url(#folder)" stroke="#e6a92e" stroke-width="2"/>
+  <text x="116" y="31" font-weight="700" fill="#5d45ac">plugins</text>
+  <path d="M218 23h40" stroke="#a28ae9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M250 15l10 8-10 8" fill="none" stroke="#a28ae9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</g>
+
+<!-- arrow -->
+<path d="M555 315h70" stroke="url(#purple)" stroke-width="9" stroke-linecap="round"/>
+<path d="M610 294l22 21-22 21" fill="none" stroke="#7055c7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- plugin folder -->
+<g transform="translate(720 225)">
+ <path d="M0 24h105l28 24h190v142H0z" fill="url(#folder)" stroke="#e3a32b" stroke-width="3"/>
+ <path d="M0 60h323v130H0z" fill="#ffe5a0" opacity=".7"/>
+ <text x="160" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#694c13">my-plugin</text>
+ <text x="160" y="144" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#765e2d">example folder name</text>
+</g>
+
+<!-- files and subfolder -->
+<g transform="translate(720 405)">
+ <rect x="0" y="0" width="64" height="50" rx="8" fill="#f2edff" stroke="#9b83df" stroke-width="2"/>
+ <path d="M18 14h28M18 24h28M18 34h18" stroke="#7d64c9" stroke-width="3" stroke-linecap="round"/>
+ <rect x="78" y="0" width="64" height="50" rx="8" fill="#f2edff" stroke="#9b83df" stroke-width="2"/>
+ <path d="M96 14h28M96 24h28M96 34h18" stroke="#7d64c9" stroke-width="3" stroke-linecap="round"/>
+ <rect x="156" y="0" width="64" height="50" rx="8" fill="#f2edff" stroke="#9b83df" stroke-width="2"/>
+ <path d="M174 14h28M174 24h28M174 34h18" stroke="#7d64c9" stroke-width="3" stroke-linecap="round"/>
+ <path d="M244 12h25l9 9h52v29h-86z" fill="#e4f4ed" stroke="#64a78b" stroke-width="2"/>
+ <text x="287" y="39" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#35765b">folder</text>
+</g>
+
+<rect x="200" y="500" width="800" height="42" rx="21" fill="#e9e2ff"/>
+<text x="600" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#5c45aa">The folder name is an example — choose any clear name.</text>
+</svg>
