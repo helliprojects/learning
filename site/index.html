@@ -82,18 +82,39 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
   </section>
 
   <section class="step" id="copy">
-    <div class="step-title"><span class="number">۳</span><h2>پوشه پلاگین را داخل پوشه والت بگذار</h2></div>
+    <div class="step-title"><span class="number">۳</span><h2>پوشه پلاگین‌ها را باز کن و پلاگین را کپی کن</h2></div>
     <ol>
-      <li>پوشه اصلی والتت را در فایل‌منیجر باز کن.</li>
-      <li>وارد پوشه مخفی <code>.obsidian</code> شو و بعد پوشه <code>plugins</code> را باز کن.</li>
-      <li>پوشه پلاگینی را که در مرحله قبل استخراج کردی، داخل <code>plugins</code> کپی کن.</li>
+      <li>در Obsidian به <b>Settings → Community plugins</b> برو.</li>
+      <li>در قسمت <b>Installed plugins</b> روی آیکون پوشه بزن تا پوشه پلاگین‌های همین والت باز شود.</li>
+      <li>پوشه پلاگینی را که استخراج کردی، داخل پنجره بازشده کپی کن.</li>
     </ol>
-    <span class="path">Your Vault/.obsidian/plugins/</span>
-    <div class="warning">اگر پوشه <code>.obsidian</code> را نمی‌بینی، نمایش فایل‌های مخفی را روشن کن. در ویندوز: View → Show → Hidden items؛ در مک: <b>⌘ + ⇧ + .</b>؛ در لینوکس معمولاً <b>Ctrl + H</b>.</div>
-    <div class="tip">پوشه پلاگین باید مستقیم داخل <code>plugins</code> باشد؛ مراقب نباش یک پوشه اضافه و تودرتو ایجاد شود.</div>
+    <figure>
+      <a href="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener">
+        <img src="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی از پوشه پلاگین‌ها و کپی کردن پوشه پلاگین" loading="lazy">
+      </a>
+      <figcaption>نمونه واقعی از قرار دادن پلاگین در پوشه پلاگین‌ها · تصویر: It's FOSS</figcaption>
+    </figure>
+    <div class="tip">اگر آیکون پوشه را پیدا نکردی، مسیر دستی پوشه معمولاً این است: <span class="path">Your Vault/.obsidian/plugins/</span></div>
+    <div class="warning">پوشه پلاگین باید مستقیم داخل پوشه <code>plugins</code> قرار بگیرد؛ آن را داخل یک پوشه هم‌نامِ دیگر نگذار.</div>
   </section>
 
   <section class="step" id="enable">
+    <div class="step-title"><span class="number">۴</span><h2>پلاگین را بارگذاری و فعال کن</h2></div>
+    <ol>
+      <li>به Obsidian برگرد.</li>
+      <li>در بخش <b>Community plugins</b>، فهرست پلاگین‌ها را با آیکون Refresh تازه‌سازی کن؛ اگر این گزینه را ندیدی، Obsidian را یک بار ببند و باز کن.</li>
+      <li>در قسمت <b>Installed plugins</b>، کلید کنار نام پلاگین را روشن کن.</li>
+    </ol>
+    <figure>
+      <a href="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" target="_blank" rel="noopener">
+        <img src="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" alt="تصویر واقعی از فعال‌سازی پلاگین نصب‌شده در تنظیمات Obsidian" loading="lazy">
+      </a>
+      <figcaption>نمونه واقعی از فعال‌سازی پلاگین در تنظیمات Obsidian · تصویر: It's FOSS</figcaption>
+    </figure>
+    <div class="warning">اگر Restricted Mode روشن است، برای اجرای پلاگین‌های شخص ثالث باید آن را خاموش کنی. فقط وقتی این کار را انجام بده که به منبع پلاگین اعتماد داری.</div>
+  </section>
+
+  lass="step" id="enable">
     <div class="step-title"><span class="number">۴</span><h2>به Obsidian برگرد و پلاگین را فعال کن</h2></div>
     <ol>
       <li>Obsidian را باز کن و به <b>Settings → Community plugins</b> برو.</li>
