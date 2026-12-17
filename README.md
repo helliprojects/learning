@@ -1,58 +1,24 @@
-# راهنمای نصب دستی پلاگین در Obsidian
+# راهنمای تصویری نصب دستی پلاگین در Obsidian
 
-این مخزن یک راهنمای فارسی، تصویری و مناسب کاربران کاملاً مبتدی برای نصب دستی افزونه‌های Obsidian است.
+یک راهنمای فارسی کوتاه برای نصب دستی پلاگین در نسخه دسکتاپ Obsidian.
 
 ## مشاهده آموزش
 
-پس از فعال‌سازی GitHub Pages، سایت از این نشانی در دسترس خواهد بود:
+https://helliprojects.github.io/learning/
 
-**https://helliprojects.github.io/learning/**
+## مراحل آموزش
 
-## محتوای آموزش
+1. دانلود نسخه آماده نصب پلاگین از بخش Releases
+2. استخراج فایل فشرده
+3. کپی پوشه پلاگین در مسیر `.obsidian/plugins/` والت
+4. فعال‌سازی پلاگین از Settings → Community plugins
 
-- دانلود نسخه آماده پلاگین از بخش Releases
-- تشخیص فایل‌های لازم و تفاوت آن‌ها با Source code
-- پیدا کردن شناسه پلاگین از `manifest.json`
-- پیدا کردن پوشه Vault و نمایش پوشه‌های مخفی
-- ساخت مسیر صحیح `.obsidian/plugins/<plugin-id>/`
-- کپی فایل‌ها و فعال‌سازی پلاگین
-- رفع خطاهای رایج در Windows، macOS و Linux
+## تصاویر
 
-## ساختار پروژه
+تصاویر رابط کاربری از راهنمای [It's FOSS – Guide to Using Plugins in Obsidian](https://itsfoss.com/obsidian-use-plugin/) گرفته شده‌اند و در سایت به منبع اصلی لینک داده شده‌اند.
 
-```text
-learning/
-├── .github/
-│   └── workflows/
-│       └── pages.yml
-├── site/
-│   ├── index.html
-│   ├── 404.html
-│   └── favicon.svg
-└── README.md
-```
+## انتشار
 
-## انتشار در GitHub Pages
+سایت با GitHub Actions از پوشه `site/` منتشر می‌شود. برای فعال‌سازی اولیه، در تنظیمات مخزن به Settings → Pages بروید و Source را روی **GitHub Actions** قرار دهید.
 
-برای انتشار خودکار، فایل workflow در مسیر `.github/workflows/pages.yml` قرار دارد.
-
-فقط یک تنظیم اولیه لازم است:
-
-1. در GitHub وارد بخش **Settings** همین مخزن شوید.
-2. از ستون کناری **Pages** را باز کنید.
-3. در قسمت **Build and deployment**، گزینه **Source** را روی **GitHub Actions** قرار دهید.
-4. پس از ذخیره، به تب **Actions** بروید و اجرای workflow با نام **Deploy to GitHub Pages** را بررسی کنید. اگر اجرای قبلی پیش از فعال‌سازی Pages شکست خورده بود، آن را دوباره اجرا کنید.
-
-پس از موفقیت انتشار، سایت در نشانی بالا نمایش داده می‌شود. هر بار که فایل‌های شاخه `main` تغییر کنند، سایت به‌صورت خودکار به‌روزرسانی خواهد شد.
-
-## توسعه محلی
-
-فایل `site/index.html` را مستقیماً در مرورگر باز کنید. پروژه برای نمایش سایت به Node.js، بسته‌های npm یا سرویس خارجی نیاز ندارد.
-
-## منابع
-
-- [مستندات رسمی توسعه پلاگین Obsidian](https://docs.obsidian.md/plugins/build)
-- [سیاست‌های توسعه‌دهندگان Obsidian](https://docs.obsidian.md/community-directory/developer-policies)
-- [راهنمای رسمی GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
-
-> این راهنما مستقل و غیررسمی است و وابستگی یا تأیید رسمی از سوی Obsidian ندارد.
+> این آموزش مستقل و غیررسمی است و وابستگی یا تأیید رسمی از سوی Obsidian ندارد.
