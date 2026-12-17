@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#6752b5">
-<meta name="description" content="راهنمای کوتاه و تصویری نصب دستی پلاگین در Obsidian؛ از دانلود تا فعال‌سازی.">
+<meta name="description" content="آموزش کوتاه و تصویری نصب دستی پلاگین Obsidian با تصاویر واقعی و واضح از GitHub و خود برنامه.">
 <title>نصب دستی پلاگین در Obsidian | راهنمای تصویری</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
@@ -16,18 +16,22 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 header{height:66px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 940px)/2),20px);position:sticky;top:0;z-index:5}
 .brand{font-weight:900;display:flex;align-items:center;gap:10px}.mark{width:35px;height:35px;border-radius:11px;background:var(--accent);color:white;display:grid;place-items:center;font-size:20px}
 .actions{display:flex;gap:8px;align-items:center}.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:10px;font:inherit;cursor:pointer}
-main{max-width:900px;margin:34px auto;padding:0 18px}.hero{background:linear-gradient(130deg,#30264f,#5b4b96 65%,#8875cf);color:#fff;border-radius:24px;padding:34px 36px;box-shadow:0 18px 42px #4e3b8028}
+main{max-width:940px;margin:34px auto;padding:0 18px}.hero{background:linear-gradient(130deg,#30264f,#5b4b96 65%,#8875cf);color:#fff;border-radius:24px;padding:34px 36px;box-shadow:0 18px 42px #4e3b8028}
 .kicker{font-size:12px;color:#e3dcff;font-weight:800}.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.5;margin:8px 0}.hero p{margin:0;color:#e8e2fa;max-width:670px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{font-size:12px;border:1px solid #ffffff44;background:#ffffff13;border-radius:30px;padding:3px 11px}
 .intro{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 18px;color:var(--muted);font-size:13px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0;box-shadow:var(--shadow)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:23px;margin:17px 0;box-shadow:var(--shadow)}
 .step-title{display:flex;align-items:center;gap:12px;margin-bottom:8px}.number{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-size:19px;font-weight:900}
-h2{font-size:20px;line-height:1.6;margin:0}.step p{margin:7px 0 13px}.step ol{margin:8px 0;padding-right:24px}.step li{padding:2px 0}
-figure{margin:15px 0 4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;overflow:hidden}figure a{display:block}figure img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:8px;background:#fff}
-figcaption{font-size:11px;color:var(--muted);padding:8px 5px 1px;text-align:center}.path{direction:ltr;display:block;text-align:left;background:#211f30;color:#f0eaff;padding:11px 14px;border-radius:10px;overflow-wrap:anywhere;font:13px/1.8 ui-monospace,Consolas,monospace;margin:10px 0}
+h2{font-size:20px;line-height:1.6;margin:0}.step p{margin:7px 0 13px}.step ol{margin:8px 0;padding-right:24px}.step li{padding:3px 0}
+figure{margin:17px 0 5px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;overflow:hidden}
+figure a{display:block;cursor:zoom-in}
+figure img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:center;border-radius:8px;background:#fff}
+figcaption{font-size:11px;color:var(--muted);padding:9px 5px 1px;text-align:center}
+.zoom-hint{font-size:11px;color:var(--muted);text-align:center;margin-top:2px}
+.path{direction:ltr;display:block;text-align:left;background:#211f30;color:#f0eaff;padding:11px 14px;border-radius:10px;overflow-wrap:anywhere;font:13px/1.8 ui-monospace,Consolas,monospace;margin:10px 0}
 .tip,.warning{font-size:13px;padding:11px 14px;border-radius:11px;margin:12px 0}.tip{background:var(--soft);border-right:4px solid var(--accent)}.warning{background:var(--warn);border-right:4px solid #c38a29}
 .end{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin:18px 0}.end h2{margin-bottom:6px}.muted{color:var(--muted);font-size:13px}
 footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding:25px 10px 40px}
-@media(max-width:600px){header{padding:0 13px}.actions .text{display:none}main{margin:18px auto;padding:0 12px}.hero{padding:25px 21px}.step{padding:17px}.step-title{align-items:flex-start}figure{padding:6px}}
+@media(max-width:600px){header{padding:0 13px}.actions .text{display:none}main{margin:18px auto;padding:0 12px}.hero{padding:25px 21px}.step{padding:17px}.step-title{align-items:flex-start}figure{padding:7px}figure img{max-height:480px}}
 </style>
 </head>
 <body>
@@ -42,70 +46,89 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
   <section class="hero">
     <div class="kicker">راهنمای سریع · نسخه دسکتاپ</div>
     <h1>نصب دستی پلاگین در Obsidian</h1>
-    <p>چهار قدم ساده: پلاگین را دانلود کن، پوشه‌اش را در جای درست بگذار و از داخل Obsidian فعالش کن.</p>
-    <div class="pills"><span class="pill">۴ مرحله</span><span class="pill">حدود ۳ تا ۵ دقیقه</span><span class="pill">Windows · macOS · Linux</span></div>
+    <p>چهار قدم کوتاه با تصویرهای واقعی از صفحه دانلود، پوشه پلاگین‌ها و تنظیمات Obsidian.</p>
+    <div class="pills"><span class="pill">۴ مرحله</span><span class="pill">حدود ۵ دقیقه</span><span class="pill">Windows · macOS · Linux</span></div>
   </section>
 
-  <div class="intro"><b>قبل از شروع:</b> این روش برای نسخه دسکتاپ Obsidian است. پلاگین را فقط از مخزن رسمی سازنده یا منبعی که به آن اعتماد داری دانلود کن؛ پلاگین‌ها کد اجرا می‌کنند.</div>
+  <div class="intro"><b>قبل از شروع:</b> این راهنما برای نسخه دسکتاپ است. پلاگین‌ها کد اجرا می‌کنند؛ فایل‌ها را فقط از مخزن رسمی سازنده یا منبع قابل اعتماد بگیر.</div>
 
   <section class="step" id="download">
-    <div class="step-title"><span class="number">۱</span><h2>پلاگین را دانلود کن</h2></div>
+    <div class="step-title"><span class="number">۱</span><h2>فایل‌های آماده پلاگین را دانلود کن</h2></div>
     <ol>
-      <li>صفحه GitHub پلاگین را باز کن.</li>
-      <li>وارد بخش <b>Releases</b> شو.</li>
-      <li>نسخه آماده نصب را دانلود کن؛ معمولاً به شکل ZIP ارائه می‌شود.</li>
+      <li>صفحه GitHub پلاگین را باز کن و وارد بخش <b>Releases</b> شو.</li>
+      <li>آخرین نسخه را باز کن و در قسمت <b>Assets</b> فایل‌های <code>main.js</code> و <code>manifest.json</code> را دانلود کن.</li>
+      <li>اگر فایل <code>styles.css</code> هم وجود داشت، آن را نیز دانلود کن.</li>
     </ol>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/download-files.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/download-files.png" alt="تصویر واقعی از دانلود بسته پلاگین در صفحه GitHub" loading="lazy"></a>
-      <figcaption>نمونه واقعی از صفحه دانلود پلاگین در GitHub · تصویر: It's FOSS</figcaption>
+      <a href="https://forum.obsidian.md/uploads/default/original/3X/a/0/a00db6ac4dc55e9632304d82d9b5b82a89ffa231.png" target="_blank" rel="noopener">
+        <img src="https://forum.obsidian.md/uploads/default/original/3X/a/0/a00db6ac4dc55e9632304d82d9b5b82a89ffa231.png" alt="تصویر واقعی صفحه GitHub Releases و فایل‌های main.js و manifest.json و styles.css" loading="lazy" decoding="async">
+      </a>
+      <figcaption>صفحه واقعی GitHub Releases؛ فایل‌های آماده در بخش Assets مشخص شده‌اند.</figcaption>
+      <div class="zoom-hint">برای دیدن تصویر با اندازه اصلی، روی آن کلیک کن.</div>
     </figure>
-    <div class="tip">فایل ZIP بخش <b>Source code</b> را با نسخه آماده نصب اشتباه نگیر. اگر سازنده فایل جداگانه‌ای برای نصب منتشر کرده، همان را بگیر.</div>
+    <div class="tip">فایل‌های <b>Source code (zip)</b> و <b>Source code (tar.gz)</b> را با فایل‌های آماده اجرای پلاگین اشتباه نگیر.</div>
   </section>
 
-  <section class="step" id="extract">
-    <div class="step-title"><span class="number">۲</span><h2>فایل ZIP را استخراج کن</h2></div>
-    <p>روی فایل دانلودشده راست‌کلیک کن و گزینه <b>Extract</b> یا <b>Extract All</b> را بزن. پوشه‌ای را که از بسته آماده نصب به دست می‌آید نگه دار.</p>
-    <div class="tip">اگر بسته چند پوشه تو در تو دارد، پوشه اصلی خود پلاگین را پیدا کن؛ پوشه مادرِ اضافی را با آن اشتباه نگیر.</div>
+  <section class="step" id="folder">
+    <div class="step-title"><span class="number">۲</span><h2>پوشه پلاگین‌های والت را باز کن</h2></div>
+    <ol>
+      <li>در Obsidian به <b>Settings → Community plugins → Installed plugins</b> برو.</li>
+      <li>روی آیکون پوشه کنار عنوان <b>Installed plugins</b> کلیک کن تا پوشه درست همین والت باز شود.</li>
+    </ol>
+    <figure>
+      <a href="https://forum.obsidian.md/uploads/default/original/3X/c/8/c8ec955fec93ca7eb5b42ed6b4efb450679509c7.png" target="_blank" rel="noopener">
+        <img src="https://forum.obsidian.md/uploads/default/original/3X/c/8/c8ec955fec93ca7eb5b42ed6b4efb450679509c7.png" alt="تصویر واقعی فایل‌منیجر ویندوز در مسیر .obsidian/plugins" loading="lazy" decoding="async">
+      </a>
+      <figcaption>نمونه واقعی از پوشه <code>.obsidian/plugins</code> در فایل‌منیجر ویندوز.</figcaption>
+      <div class="zoom-hint">برای دیدن تصویر با اندازه اصلی، روی آن کلیک کن.</div>
+    </figure>
+    <div class="tip">اگر خواستی مسیر را دستی پیدا کنی، پوشه <code>.obsidian</code> داخل پوشه اصلی والت است و ممکن است مخفی باشد.</div>
   </section>
 
   <section class="step" id="copy">
-    <div class="step-title"><span class="number">۳</span><h2>پوشه پلاگین‌ها را باز کن و پلاگین را کپی کن</h2></div>
+    <div class="step-title"><span class="number">۳</span><h2>پوشه پلاگین را بساز و فایل‌ها را داخلش کپی کن</h2></div>
     <ol>
-      <li>در Obsidian به <b>Settings → Community plugins</b> برو.</li>
-      <li>در قسمت <b>Installed plugins</b> روی آیکون پوشه بزن تا پوشه پلاگین‌های همین والت باز شود.</li>
-      <li>پوشه پلاگینی را که استخراج کردی، داخل پنجره بازشده کپی کن.</li>
+      <li>داخل پوشه <code>plugins</code> یک پوشه جدید بساز.</li>
+      <li>نام پوشه را دقیقاً برابر مقدار <code>id</code> در فایل <code>manifest.json</code> قرار بده.</li>
+      <li>فایل‌های دانلودشده را مستقیماً داخل همین پوشه کپی کن.</li>
     </ol>
+    <span class="path">Your Vault/.obsidian/plugins/plugin-id/</span>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی از پوشه پلاگین‌ها و کپی کردن پوشه پلاگین" loading="lazy"></a>
-      <figcaption>نمونه واقعی از قرار دادن پلاگین در پوشه پلاگین‌ها · تصویر: It's FOSS</figcaption>
+      <a href="https://itsfoss.com/content/images/size/w1000/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener">
+        <img src="https://itsfoss.com/content/images/size/w1000/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی فایل‌های main.js و manifest.json و styles.css در پوشه پلاگین Obsidian" loading="lazy" decoding="async">
+      </a>
+      <figcaption>نمونه واقعی از فایل‌هایی که باید داخل پوشه پلاگین باشند · تصویر: It's FOSS.</figcaption>
+      <div class="zoom-hint">برای دیدن تصویر با اندازه اصلی، روی آن کلیک کن.</div>
     </figure>
-    <div class="tip">اگر آیکون پوشه را پیدا نکردی، مسیر دستی پوشه معمولاً این است:<span class="path">Your Vault/.obsidian/plugins/</span></div>
-    <div class="warning">پوشه پلاگین باید مستقیم داخل پوشه <code>plugins</code> قرار بگیرد؛ آن را داخل یک پوشه هم‌نامِ دیگر نگذار.</div>
+    <div class="warning">فایل‌ها باید مستقیماً داخل پوشه‌ای باشند که نامش همان <code>id</code> است؛ پوشه اضافه و تودرتو نساز.</div>
   </section>
 
   <section class="step" id="enable">
-    <div class="step-title"><span class="number">۴</span><h2>پلاگین را بارگذاری و فعال کن</h2></div>
+    <div class="step-title"><span class="number">۴</span><h2>فهرست را تازه‌سازی و پلاگین را فعال کن</h2></div>
     <ol>
       <li>به Obsidian برگرد.</li>
-      <li>در بخش <b>Community plugins</b>، فهرست پلاگین‌ها را با آیکون Refresh تازه‌سازی کن؛ اگر این گزینه را ندیدی، Obsidian را یک بار ببند و باز کن.</li>
-      <li>در قسمت <b>Installed plugins</b>، کلید کنار نام پلاگین را روشن کن.</li>
+      <li>در بخش <b>Installed plugins</b> روی آیکون Refresh کلیک کن.</li>
+      <li>نام پلاگین را پیدا کن و کلید کنارش را روشن کن.</li>
     </ol>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" alt="تصویر واقعی از فعال‌سازی پلاگین نصب‌شده در تنظیمات Obsidian" loading="lazy"></a>
-      <figcaption>نمونه واقعی از فعال‌سازی پلاگین در تنظیمات Obsidian · تصویر: It's FOSS</figcaption>
+      <a href="https://forum.obsidian.md/uploads/default/original/3X/c/2/c200357b579ee493dc80b4d91487abeabf433b86.png" target="_blank" rel="noopener">
+        <img src="https://forum.obsidian.md/uploads/default/original/3X/c/2/c200357b579ee493dc80b4d91487abeabf433b86.png" alt="تصویر واقعی از تنظیمات Community plugins در Obsidian 1.13.1 با آیکون پوشه و کلید فعال‌سازی پلاگین" loading="lazy" decoding="async">
+      </a>
+      <figcaption>نمای واقعی تنظیمات Community plugins در Obsidian 1.13.1؛ آیکون‌های پوشه، تازه‌سازی و کلید پلاگین در این بخش قرار دارند.</figcaption>
+      <div class="zoom-hint">برای دیدن تصویر با اندازه اصلی، روی آن کلیک کن.</div>
     </figure>
-    <div class="warning">اگر Restricted Mode روشن است، برای اجرای پلاگین‌های شخص ثالث باید آن را خاموش کنی. فقط وقتی این کار را انجام بده که به منبع پلاگین اعتماد داری.</div>
+    <div class="warning">اگر Restricted Mode روشن است، برای اجرای پلاگین‌های شخص ثالث باید آن را خاموش کنی. فقط پلاگین‌هایی را فعال کن که به منبعشان اعتماد داری.</div>
   </section>
 
   <section class="end">
     <h2>تمام شد! 🎉</h2>
-    <p>اگر پلاگین در فهرست Community plugins دیده می‌شود و کلیدش روشن است، نصب انجام شده.</p>
-    <p class="muted">اگر کار نکرد، اول مسیر <code>.obsidian/plugins</code> و تودرتو نبودن پوشه پلاگین را بررسی کن.</p>
+    <p>اگر نام پلاگین در Installed plugins دیده می‌شود و کلیدش روشن است، نصب انجام شده.</p>
+    <p class="muted">اگر پلاگین ظاهر نشد، اول مسیر پوشه و نام آن را با مقدار <code>id</code> در <code>manifest.json</code> مقایسه کن.</p>
   </section>
 
   <footer>
-    تصاویر رابط کاربری از راهنمای <a href="https://itsfoss.com/obsidian-use-plugin/" target="_blank" rel="noopener">It's FOSS – Guide to Using Plugins in Obsidian</a> گرفته شده‌اند و به منبع اصلی لینک دارند.<br>
-    برای جزئیات بیشتر: <a href="https://obsidian.md/help/community-plugins" target="_blank" rel="noopener">راهنمای رسمی پلاگین‌های Obsidian</a> · <a href="https://help.obsidian.md/" target="_blank" rel="noopener">Obsidian Help</a><br>
+    تصاویر صفحه GitHub و فایل‌منیجر از گفتگوهای انجمن Obsidian و تصویر فایل‌های پلاگین از <a href="https://itsfoss.com/obsidian-use-plugin/" target="_blank" rel="noopener">راهنمای It's FOSS</a> هستند؛ برای مشاهده نسخه اصلی روی هر تصویر کلیک کن.<br>
+    منابع رسمی: <a href="https://docs.obsidian.md/Plugins/Getting%20started/Build%20a%20plugin" target="_blank" rel="noopener">راهنمای نصب و فعال‌سازی پلاگین</a> · <a href="https://docs.obsidian.md/Reference/Manifest" target="_blank" rel="noopener">ساختار manifest.json</a><br>
     این آموزش مستقل و غیررسمی است و وابستگی یا تأیید رسمی از سوی Obsidian ندارد.
   </footer>
 </main>
