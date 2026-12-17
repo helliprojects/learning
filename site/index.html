@@ -11,25 +11,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{--bg:#f6f5fa;--card:#fff;--ink:#26233a;--muted:#777488;--line:#e9e6f0;--accent:#705bc2;--soft:#f0edfb;--warn:#fff5df;--shadow:0 12px 35px #2820440d}
 [data-theme="dark"]{--bg:#171622;--card:#211f30;--ink:#f4f1ff;--muted:#aaa6bb;--line:#3a374c;--accent:#b5a4ff;--soft:#302a49;--warn:#3b321f;--shadow:0 12px 35px #0003}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/2 Vazirmatn,Tahoma,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/2 Vazirmatn,Tahoma,sans-serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 header{height:66px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - 940px)/2),20px);position:sticky;top:0;z-index:5}
 .brand{font-weight:900;display:flex;align-items:center;gap:10px}.mark{width:35px;height:35px;border-radius:11px;background:var(--accent);color:white;display:grid;place-items:center;font-size:20px}
 .actions{display:flex;gap:8px;align-items:center}.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:10px;font:inherit;cursor:pointer}
-main{max-width:900px;margin:34px auto;padding:0 18px}
-.hero{background:linear-gradient(130deg,#30264f,#5b4b96 65%,#8875cf);color:#fff;border-radius:24px;padding:34px 36px;box-shadow:0 18px 42px #4e3b8028}
+main{max-width:900px;margin:34px auto;padding:0 18px}.hero{background:linear-gradient(130deg,#30264f,#5b4b96 65%,#8875cf);color:#fff;border-radius:24px;padding:34px 36px;box-shadow:0 18px 42px #4e3b8028}
 .kicker{font-size:12px;color:#e3dcff;font-weight:800}.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.5;margin:8px 0}.hero p{margin:0;color:#e8e2fa;max-width:670px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{font-size:12px;border:1px solid #ffffff44;background:#ffffff13;border-radius:30px;padding:3px 11px}
 .intro{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 18px;color:var(--muted);font-size:13px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0;box-shadow:var(--shadow)}
 .step-title{display:flex;align-items:center;gap:12px;margin-bottom:8px}.number{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-size:19px;font-weight:900}
-h2{font-size:20px;line-height:1.6;margin:0}.step p{margin:7px 0 13px}.step ol{margin:8px 0;padding-right:24px}.step li{padding:2px 0}.muted{color:var(--muted);font-size:13px}
-figure{margin:15px 0 4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;overflow:hidden}
-figure a{display:block}figure img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:8px;background:#fff}
-figcaption{font-size:11px;color:var(--muted);padding:8px 5px 1px;text-align:center}
-.path{direction:ltr;display:block;text-align:left;background:#211f30;color:#f0eaff;padding:13px 15px;border-radius:11px;overflow-wrap:anywhere;font:13px/1.8 ui-monospace,Consolas,monospace;margin:12px 0}
+h2{font-size:20px;line-height:1.6;margin:0}.step p{margin:7px 0 13px}.step ol{margin:8px 0;padding-right:24px}.step li{padding:2px 0}
+figure{margin:15px 0 4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px;overflow:hidden}figure a{display:block}figure img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:8px;background:#fff}
+figcaption{font-size:11px;color:var(--muted);padding:8px 5px 1px;text-align:center}.path{direction:ltr;display:block;text-align:left;background:#211f30;color:#f0eaff;padding:11px 14px;border-radius:10px;overflow-wrap:anywhere;font:13px/1.8 ui-monospace,Consolas,monospace;margin:10px 0}
 .tip,.warning{font-size:13px;padding:11px 14px;border-radius:11px;margin:12px 0}.tip{background:var(--soft);border-right:4px solid var(--accent)}.warning{background:var(--warn);border-right:4px solid #c38a29}
-.end{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin:18px 0}.end h2{margin-bottom:6px}
+.end{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin:18px 0}.end h2{margin-bottom:6px}.muted{color:var(--muted);font-size:13px}
 footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding:25px 10px 40px}
 @media(max-width:600px){header{padding:0 13px}.actions .text{display:none}main{margin:18px auto;padding:0 12px}.hero{padding:25px 21px}.step{padding:17px}.step-title{align-items:flex-start}figure{padding:6px}}
 </style>
@@ -50,9 +46,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
     <div class="pills"><span class="pill">۴ مرحله</span><span class="pill">حدود ۳ تا ۵ دقیقه</span><span class="pill">Windows · macOS · Linux</span></div>
   </section>
 
-  <div class="intro">
-    <b>قبل از شروع:</b> این روش برای نسخه دسکتاپ Obsidian است. پلاگین را فقط از مخزن رسمی سازنده یا منبعی که به آن اعتماد داری دانلود کن؛ پلاگین‌ها کد اجرا می‌کنند.
-  </div>
+  <div class="intro"><b>قبل از شروع:</b> این روش برای نسخه دسکتاپ Obsidian است. پلاگین را فقط از مخزن رسمی سازنده یا منبعی که به آن اعتماد داری دانلود کن؛ پلاگین‌ها کد اجرا می‌کنند.</div>
 
   <section class="step" id="download">
     <div class="step-title"><span class="number">۱</span><h2>پلاگین را دانلود کن</h2></div>
@@ -62,9 +56,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
       <li>نسخه آماده نصب را دانلود کن؛ معمولاً به شکل ZIP ارائه می‌شود.</li>
     </ol>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/download-files.png" target="_blank" rel="noopener">
-        <img src="https://itsfoss.com/content/images/2025/05/download-files.png" alt="تصویر واقعی از دانلود بسته پلاگین در صفحه GitHub" loading="lazy">
-      </a>
+      <a href="https://itsfoss.com/content/images/2025/05/download-files.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/download-files.png" alt="تصویر واقعی از دانلود بسته پلاگین در صفحه GitHub" loading="lazy"></a>
       <figcaption>نمونه واقعی از صفحه دانلود پلاگین در GitHub · تصویر: It's FOSS</figcaption>
     </figure>
     <div class="tip">فایل ZIP بخش <b>Source code</b> را با نسخه آماده نصب اشتباه نگیر. اگر سازنده فایل جداگانه‌ای برای نصب منتشر کرده، همان را بگیر.</div>
@@ -72,13 +64,8 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
 
   <section class="step" id="extract">
     <div class="step-title"><span class="number">۲</span><h2>فایل ZIP را استخراج کن</h2></div>
-    <p>روی فایل دانلودشده راست‌کلیک کن و گزینه <b>Extract</b> یا <b>Extract All</b> را بزن. پوشه‌ای که از بسته آماده نصب به دست می‌آید را نگه دار.</p>
-    <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener">
-        <img src="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی از پوشه پلاگین و محتویات استخراج‌شده" loading="lazy">
-      </a>
-      <figcaption>نمونه واقعی از پوشه پلاگین پس از استخراج · تصویر: It's FOSS</figcaption>
-    </figure>
+    <p>روی فایل دانلودشده راست‌کلیک کن و گزینه <b>Extract</b> یا <b>Extract All</b> را بزن. پوشه‌ای را که از بسته آماده نصب به دست می‌آید نگه دار.</p>
+    <div class="tip">اگر بسته چند پوشه تو در تو دارد، پوشه اصلی خود پلاگین را پیدا کن؛ پوشه مادرِ اضافی را با آن اشتباه نگیر.</div>
   </section>
 
   <section class="step" id="copy">
@@ -89,12 +76,10 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
       <li>پوشه پلاگینی را که استخراج کردی، داخل پنجره بازشده کپی کن.</li>
     </ol>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener">
-        <img src="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی از پوشه پلاگین‌ها و کپی کردن پوشه پلاگین" loading="lazy">
-      </a>
+      <a href="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/paste-plugin-contents-obsidian.png" alt="تصویر واقعی از پوشه پلاگین‌ها و کپی کردن پوشه پلاگین" loading="lazy"></a>
       <figcaption>نمونه واقعی از قرار دادن پلاگین در پوشه پلاگین‌ها · تصویر: It's FOSS</figcaption>
     </figure>
-    <div class="tip">اگر آیکون پوشه را پیدا نکردی، مسیر دستی پوشه معمولاً این است: <span class="path">Your Vault/.obsidian/plugins/</span></div>
+    <div class="tip">اگر آیکون پوشه را پیدا نکردی، مسیر دستی پوشه معمولاً این است:<span class="path">Your Vault/.obsidian/plugins/</span></div>
     <div class="warning">پوشه پلاگین باید مستقیم داخل پوشه <code>plugins</code> قرار بگیرد؛ آن را داخل یک پوشه هم‌نامِ دیگر نگذار.</div>
   </section>
 
@@ -106,28 +91,10 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
       <li>در قسمت <b>Installed plugins</b>، کلید کنار نام پلاگین را روشن کن.</li>
     </ol>
     <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" target="_blank" rel="noopener">
-        <img src="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" alt="تصویر واقعی از فعال‌سازی پلاگین نصب‌شده در تنظیمات Obsidian" loading="lazy">
-      </a>
+      <a href="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" target="_blank" rel="noopener"><img src="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" alt="تصویر واقعی از فعال‌سازی پلاگین نصب‌شده در تنظیمات Obsidian" loading="lazy"></a>
       <figcaption>نمونه واقعی از فعال‌سازی پلاگین در تنظیمات Obsidian · تصویر: It's FOSS</figcaption>
     </figure>
     <div class="warning">اگر Restricted Mode روشن است، برای اجرای پلاگین‌های شخص ثالث باید آن را خاموش کنی. فقط وقتی این کار را انجام بده که به منبع پلاگین اعتماد داری.</div>
-  </section>
-
-  lass="step" id="enable">
-    <div class="step-title"><span class="number">۴</span><h2>به Obsidian برگرد و پلاگین را فعال کن</h2></div>
-    <ol>
-      <li>Obsidian را باز کن و به <b>Settings → Community plugins</b> برو.</li>
-      <li>اگر پلاگین در فهرست دیده نمی‌شود، یک بار Obsidian را ببند و دوباره باز کن یا فهرست پلاگین‌ها را Refresh کن.</li>
-      <li>کلید کنار نام پلاگین را روشن کن.</li>
-    </ol>
-    <figure>
-      <a href="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" target="_blank" rel="noopener">
-        <img src="https://itsfoss.com/content/images/2025/05/enable-manually-installed-plugin.png" alt="تصویر واقعی از فعال‌سازی پلاگین نصب‌شده در تنظیمات Obsidian" loading="lazy">
-      </a>
-      <figcaption>نمونه واقعی از فعال‌سازی پلاگین در تنظیمات Obsidian · تصویر: It's FOSS</figcaption>
-    </figure>
-    <div class="warning">برای اجرای پلاگین‌های شخص ثالث ممکن است لازم باشد Restricted Mode را خاموش کنی. فقط وقتی این کار را انجام بده که به منبع پلاگین اعتماد داری.</div>
   </section>
 
   <section class="end">
@@ -137,14 +104,11 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;padding
   </section>
 
   <footer>
-    تصاویر محیط برنامه از راهنمای <a href="https://itsfoss.com/obsidian-use-plugin/" target="_blank" rel="noopener">It's FOSS – Guide to Using Plugins in Obsidian</a> گرفته شده‌اند و به منبع اصلی لینک دارند.<br>
-    برای جزئیات بیشتر: <a href="https://obsidian.md/help/community-plugins" target="_blank" rel="noopener">راهنمای رسمی پلاگین‌های Obsidian</a> ·
-    <a href="https://help.obsidian.md/" target="_blank" rel="noopener">Obsidian Help</a><br>
+    تصاویر رابط کاربری از راهنمای <a href="https://itsfoss.com/obsidian-use-plugin/" target="_blank" rel="noopener">It's FOSS – Guide to Using Plugins in Obsidian</a> گرفته شده‌اند و به منبع اصلی لینک دارند.<br>
+    برای جزئیات بیشتر: <a href="https://obsidian.md/help/community-plugins" target="_blank" rel="noopener">راهنمای رسمی پلاگین‌های Obsidian</a> · <a href="https://help.obsidian.md/" target="_blank" rel="noopener">Obsidian Help</a><br>
     این آموزش مستقل و غیررسمی است و وابستگی یا تأیید رسمی از سوی Obsidian ندارد.
   </footer>
 </main>
-<script>
-document.getElementById('theme').addEventListener('click',()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';});
-</script>
+<script>document.getElementById('theme').addEventListener('click',()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';});</script>
 </body>
 </html>
